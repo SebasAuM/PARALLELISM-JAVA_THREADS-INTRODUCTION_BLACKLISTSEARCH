@@ -4,11 +4,24 @@
  * and open the template in the editor.
  */
 package edu.eci.arsw.threads;
-
+import java.lang.*;
 /**
  *
  * @author hcadavid
  */
-public class CountThread {
-    
+public class CountThread extends Thread {
+    public void run(){  
+        System.out.println("thread is running...");  
+      } 
+       public static void main(String[] args) {
+         CountThread obj = new CountThread();
+         obj.start();
+    }
+
+    public void Numbers (int a , int b ){
+         for (int i = a; i<b; i++){
+            System.out.println(i);
+        }
+    }
+
 }
