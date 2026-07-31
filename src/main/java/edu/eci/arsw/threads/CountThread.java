@@ -11,17 +11,21 @@ import java.lang.*;
  */
 public class CountThread extends Thread {
     public void run(){  
-        System.out.println("thread is running...");  
+        Numbers(1,10);  
       } 
        public static void main(String[] args) {
          CountThread obj = new CountThread();
          obj.start();
     }
-
-    public void Numbers (int a , int b ){
+    public void Numbers (int a, int b ){
+        if (a < b && a != b ) {
          for (int i = a; i<b; i++){
             System.out.println(i);
+        }
+        }else{
+            System.err.println("Error en A y B ");
         }
     }
 
 }
+
