@@ -19,11 +19,40 @@
 **Parte I - Introducción a Hilos en Java**
 
 1. De acuerdo con lo revisado en las lecturas, complete las clases CountThread, para que las mismas definan el ciclo de vida de un hilo que imprima por pantalla los números entre A y B.
-2. Complete el método __main__ de la clase CountMainThreads para que:
+   * Se adjunta imagen correspondiente al codigo solicutado en este punto.
+   * <img width="425" height="626" alt="image" src="https://github.com/user-attachments/assets/365cb4c1-3905-4c70-a463-004727ecc56c" />
+
+
+
+   
+3. Complete el método __main__ de la clase CountMainThreads para que:
 	1. Cree 3 hilos de tipo CountThread, asignándole al primero el intervalo [0..99], al segundo [99..199], y al tercero [200..299].
-	2. Inicie los tres hilos con 'start()'.
-	3. Ejecute y revise la salida por pantalla. 
-	4. Cambie el incio con 'start()' por 'run()'. Cómo cambia la salida?, por qué?.
+	* Se adjunta imagen de la creacion de los 3 hilos, usando los valores de ejemplo pero permitiendo el cambio rapido a travez de variables.
+ 	* <img width="538" height="730" alt="image" src="https://github.com/user-attachments/assets/f5041326-6813-43d4-a35d-9a9746f36004" />
+	 
+    
+	3. Inicie los tres hilos con 'start()'.
+    	* En la imagen presentada en la anterior pregunta se puede apreciar el codigo completo ya cumpliendo con el requisito solicitado en este punto.
+   
+	5. Ejecute y revise la salida por pantalla.
+
+    	*Inicial mente vamos a ejecutarlo con 'start()', posteriormente con 'run()' para apreciar las diferencias respecto a lo que imprime cada uno.
+    <img width="405" height="881" alt="image" src="https://github.com/user-attachments/assets/1ab372db-08c0-40bc-ae2f-3a142dc6dd54" />
+	
+	<img width="638" height="780" alt="image" src="https://github.com/user-attachments/assets/a67a2b5b-8048-4973-bd7f-e785219e5b9f" />
+
+	* Podemos evidenciar que no sigue una secuencia ya que se esta alternando en los 3 hilos que se estan ejecutando.
+
+	* En cambio ahora con el run podemos evidenciar lo siguiente. 
+	<img width="629" height="847" alt="image" src="https://github.com/user-attachments/assets/79b284a6-b1e0-4303-bfa1-c5b86becbf9c" />
+	
+	<img width="723" height="842" alt="image" src="https://github.com/user-attachments/assets/6af2b6f9-a586-4cc7-bc72-1a9cd7f07845" />
+
+	 * Vemos que si sigue una secuencia, sigue un orden. 
+
+
+    
+	7. Cambie el incio con 'start()' por 'run()'. Cómo cambia la salida?, por qué?.
 
 **Parte II - Ejercicio Black List Search**
 
