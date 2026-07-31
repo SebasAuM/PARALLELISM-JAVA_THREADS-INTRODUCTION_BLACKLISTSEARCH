@@ -10,13 +10,19 @@ import java.lang.*;
  * @author hcadavid
  */
 public class CountThread extends Thread {
-    public void run(){  
-        Numbers(1,10);  
-      } 
-       public static void main(String[] args) {
-         CountThread obj = new CountThread();
-         obj.start();
+
+    private int a;
+    private int b;
+
+    public CountThread (int a, int b){
+        this.a = a;
+        this.b = b;
     }
+    @Override
+    public void run(){  
+        Numbers(a,b);  
+      }
+
     public void Numbers (int a, int b ){
         if (a < b && a != b ) {
          for (int i = a; i<b; i++){
@@ -24,7 +30,7 @@ public class CountThread extends Thread {
         }
         }else{
             System.err.println("Error en A y B ");
-        }
+            }
     }
 
 }
