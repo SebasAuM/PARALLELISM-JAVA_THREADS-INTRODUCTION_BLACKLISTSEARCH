@@ -1,5 +1,5 @@
 
-#### SEBASTIAN AURELA MEDINA, JUAN PABLO VEGA 
+### SEBASTIAN AURELA MEDINA, JUAN PABLO VEGA 
 
 
 ### Escuela Colombiana de Ingeniería
